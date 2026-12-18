@@ -360,7 +360,7 @@
     function shouldPlay() {
       return !paused && !hovered && !focused && !document.hidden;
     }
-    setInterval(() => { if (shouldPlay()) move(1); }, 4500);
+    setInterval(() => { if (shouldPlay()) move(1); }, 2000);
     setInterval(() => {
       if (!shouldPlay()) return;
       states.forEach(state => {
@@ -369,7 +369,7 @@
           renderCards(state);
         }
       });
-    }, 3200);
+    }, 1500);
   }
 
   function initDetail(root) {
@@ -471,7 +471,7 @@
     });
     setInterval(() => {
       if (!paused && !hovered && !document.hidden && !gallery.contains(document.activeElement) && photos.length > 1) show(index + 1);
-    }, 4200);
+    }, 2000);
   }
 
   // The detail page uses the same theme as the existing homepage.
