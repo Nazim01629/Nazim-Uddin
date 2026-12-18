@@ -24,6 +24,53 @@
   }
 
   const portfolioProjects = [
+     {
+  id: "salzburg-terrain",
+  title: "Terrain Analysis of Salzburg",
+  subtitle: "University of Salzburg · Methods in Spatial Analysis · 2026",
+
+  summary: "DEM-based terrain analysis comparing elevation, slope and aspect at 5 m, 10 m and 100 m spatial resolutions.",
+
+  description: [
+    "This study examined terrain characteristics in a selected catchment in eastern Salzburg using ArcGIS Online and ArcGIS Pro.",
+
+    "Elevation, hillshade, slope and aspect maps were prepared using a 5 m digital elevation model. Five elevation zones were established at 200 m intervals to calculate zonal statistics and slope distributions.",
+
+    "The analysis compared 5 m, 10 m and 100 m DEM resolutions to evaluate the influence of spatial resolution on terrain representation and slope calculations."
+  ],
+
+  results: [
+    "Elevation ranged from approximately 415 to 1,278 metres.",
+    "The overall mean slope at 5 m resolution was approximately 14°.",
+    "The highest zonal mean slope was 33.83°.",
+    "Maximum mapped slope decreased from 78.81° to 45.80° between 5 m and 100 m resolutions.",
+    "Coarser DEM resolutions reduced local terrain details."
+  ],
+
+  tags: [
+    "ArcGIS Online",
+    "ArcGIS Pro",
+    "DEM",
+    "Terrain Analysis",
+    "Raster Analysis",
+    "Zonal Statistics"
+  ],
+
+  images: [
+    photo("Terrain analysis/elevation.jpg", "Elevation Map"),
+    photo("Terrain analysis/catchment.png", "Selected Catchment"),
+    photo("Terrain analysis/hillshade.jpg", "Hillshade Map"),
+    photo("Terrain analysis/slope-5m.jpg", "Slope Map"),
+    photo("Terrain analysis/aspect.jpg", "Aspect Map"),
+    photo("Terrain analysis/slope-histogram.png", "Slope Distribution"),
+    photo("Terrain analysis/zonal-histograms-5m.png", "5 m Zonal Histograms"),
+    photo("Terrain analysis/zonal-slope-5m.jpg", "Slope at 5 m Resolution"),
+    photo("Terrain analysis/zonal-slope-10m.jpg", "Slope at 10 m Resolution"),
+    photo("Terrain analysis/zonal-slope-100m.jpg", "Slope at 100 m Resolution"),
+    photo("Terrain analysis/zonal-histograms-10m.png", "10 m Zonal Histograms"),
+    photo("Terrain analysis/zonal-histograms-100m.png", "100 m Zonal Histograms")
+  ]
+},
     {
       id: "salzburg",
       title: "Spatial Analysis of Tourist Attractions in Salzburg",
