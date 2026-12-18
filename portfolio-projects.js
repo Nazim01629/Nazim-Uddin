@@ -26,8 +26,7 @@
   const portfolioProjects = [
      {
   id: "salzburg-terrain",
-  title: "Terrain Analysis of Salzburg",
-  subtitle: "University of Salzburg · Methods in Spatial Analysis · 2026",
+  title: "Terrain Analysis of Salzburg, Austria",
 
   summary: "DEM-based terrain analysis comparing elevation, slope and aspect at 5 m, 10 m and 100 m spatial resolutions.",
 
@@ -73,8 +72,7 @@
 },
     {
       id: "salzburg",
-      title: "Spatial Analysis of Tourist Attractions in Salzburg",
-      subtitle: "University of Salzburg · Methods in Spatial Analysis · 2026",
+      title: " Network Analysis of Tourist Attractions in Salzburg, Austria",
       summary: "Network-based accessibility analysis and route optimization using ArcGIS Online in Salzburg, Austria.",
       description: [
         "This academic project explored how the pedestrian and road networks shape access to tourist attractions, museums and hotels across Salzburg. OpenStreetMap tourism data and kindergarten locations were analysed in ArcGIS Online.",
