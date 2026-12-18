@@ -3,7 +3,7 @@
   const grid = document.getElementById("projectGrid");
   if (!grid || document.getElementById("salzburg-project")) return;
 
-  const path = "images/salzburg-analysis/";
+  const path = "images/";
   const slides = [
     { file: "walking-accessibility.jpg", caption: "Walking accessibility: 5, 10, 15 and 20 minutes" },
     { file: "museum-comparison.png", caption: "Comparison of the five closest museums by driving and walking" },
