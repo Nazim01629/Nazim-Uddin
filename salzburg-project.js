@@ -22,15 +22,7 @@
   card.innerHTML = `
     <div class="salzburg-info">
       <h3>Spatial Analysis of Tourist Attractions in Salzburg</h3>
-      <p class="salzburg-course">University of Salzburg · Methods in Spatial Analysis · 2026</p>
       <p>Network-based spatial analysis in ArcGIS Online to assess pedestrian accessibility, identify nearby museums and hotels, and optimize routes across Salzburg using OpenStreetMap tourism data and kindergarten locations.</p>
-      <ul class="salzburg-results">
-        <li><strong>31 attractions</strong> within a 20-minute walking area.</li>
-        <li><strong>5 closest museums</strong> compared using walking and driving networks.</li>
-        <li><strong>20 hotels</strong> near Getreidegasse, averaging 426.55 m of walking distance.</li>
-        <li><strong>14 museums</strong> within 10-minute walking areas of kindergartens; one-, two- and three-vehicle routing scenarios evaluated.</li>
-      </ul>
-      <p>One vehicle minimized total distance (19.40 km); three vehicles reduced the longest individual route to 42.02 minutes.</p>
       <div class="project-tags">
         <span>ArcGIS Online</span><span>Network Analysis</span><span>Accessibility</span><span>Route Optimization</span><span>OpenStreetMap</span>
       </div>
